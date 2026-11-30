@@ -98,6 +98,7 @@ Covering identity and access management, endpoint management, cloud infrastructu
 - [PagerDuty](https://www.pagerduty.com/) — Incident management and on-call scheduling platform for operations teams.
 - [Alertmanager](https://prometheus.io/docs/alerting/latest/alertmanager/) — Handles alerts from Prometheus with deduplication, grouping, routing, and silencing.
 - [Uptime Kuma](https://github.com/louislam/uptime-kuma) — Self-hosted monitoring tool with a clean UI for HTTP, TCP, DNS, and other uptime checks.
+- [SiteWatcher](https://github.com/NikKurkov/sitewatcher) — Self-hosted website monitoring for HTTP availability, response times, TLS certificates, and domain expiry, with public status pages.
 - [Vector](https://vector.dev/) — High-performance observability data pipeline for collecting, transforming, and routing logs and metrics.
 - [Thanos](https://thanos.io/) — Highly available Prometheus setup with long-term storage, global query view, and downsampling.
 - [Elastic Stack (ELK)](https://www.elastic.co/elastic-stack) — Elasticsearch, Logstash, and Kibana for search, log aggregation, and visualization at scale.

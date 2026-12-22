@@ -103,7 +103,7 @@ Covering identity and access management, endpoint management, cloud infrastructu
 - [Elastic Stack (ELK)](https://www.elastic.co/elastic-stack) — Elasticsearch, Logstash, and Kibana for search, log aggregation, and visualization at scale.
 - [Sentry](https://sentry.io/) — Application error tracking and performance monitoring with stack traces and release health.
 - [Netdata](https://www.netdata.cloud/) — Real-time infrastructure monitoring with per-second granularity and zero-configuration agents.
-- [Proxy Workbench](https://github.com/DavidVoitenko/proxy-workbench) — Network diagnostics tool for verifying HTTP responses through proxies against services you operate.
+- [Proxy Workbench](https://github.com/DavidVoitenko/proxy-workbench) — Finds free proxies, checks them on your service and shows whether it answers correctly through each one.
 
 ## Automation & Scripting
 
